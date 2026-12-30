@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="ja"><head><meta charset="utf-8">
+<title>WhiteRasCATの作品集</title>
+<meta name="description" content="チラシ、告知画像、ロゴのデータ、会議資料、Excelの集計などの自主制作を並べています。名前を打つと線のロゴになる画面もあります。">
+<link rel="canonical" href="https://whiterascat.github.io/">
+<meta property="og:type" content="website"><meta property="og:url" content="https://whiterascat.github.io/">
+<meta property="og:title" content="WhiteRasCATの作品集"><meta property="og:description" content="チラシ、告知画像、ロゴのデータ、会議資料、Excelの集計などの自主制作を並べています。名前を打つと線のロゴになる画面もあります。">
+<meta property="og:image" content="https://whiterascat.github.io/img/kasa1.jpg"><meta name="twitter:card" content="summary_large_image">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<style>
+:root{color-scheme:light}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:#fff;color:#1b1b1b;font:16px/1.8 "Meiryo","メイリオ","Yu Gothic UI",sans-serif;overflow-x:clip}
+img{display:block;max-width:100%}
+button{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:zoom-in;display:block;width:100%}
+:focus-visible{outline:3px solid #f2c230;outline-offset:3px}
+.wall{display:grid;grid-template-columns:3fr 1.15fr 1fr;grid-template-rows:1fr 1fr;height:42vw;min-height:300px}
+.wall a{overflow:hidden}.wall img{width:100%;height:100%;object-fit:cover}
+.wall a:nth-child(3) img{object-position:50% 100%}
+.wall a:nth-child(1),.wall a:nth-child(2){grid-row:span 2}
+.in{max-width:1240px;margin:auto;padding:0 max(5vw,16px)}
+header .in{display:grid;grid-template-columns:auto 1fr;gap:12px 56px;align-items:end;padding-block:36px 40px}
+h1{font-size:clamp(28px,3.6vw,44px);line-height:1.2;margin:0}
+header p{margin:0;max-width:44em}
+nav{border-top:1px solid #ddd}nav .in{display:flex;flex-wrap:wrap;gap:0 26px;padding-block:8px}
+nav a{color:inherit;text-decoration:none;padding:9px 0;font-size:15px}nav a:hover{text-decoration:underline}
+section{padding:clamp(40px,6vw,84px) 0}
+section .in{display:grid;gap:26px 48px;grid-template-columns:minmax(0,1.9fr) minmax(0,1fr);align-items:end}
+section .t{grid-column:2;grid-row:1}section .m{grid-column:1;grid-row:1}
+section.r .in{grid-template-columns:minmax(0,1fr) minmax(0,1.9fr)}
+section.r .t{grid-column:1}section.r .m{grid-column:2}
+h1,h2{word-break:auto-phrase}
+h2{font-size:clamp(23px,2.3vw,31px);line-height:1.4;margin:0 0 12px}
+.t p{margin:0 0 12px}.t .s{font-size:14px;margin:0}
+.m img{width:100%}
+.more{grid-column:1/-1;display:grid;gap:16px;grid-template-columns:var(--c)}
+.row{grid-column:1/-1;display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x proximity;padding-bottom:12px}
+.row button{flex:0 0 calc((100% - (var(--n) - 1)*14px)/var(--n));scroll-snap-align:start}
+section.pair .in{display:flex;flex-direction:column;align-items:stretch}section.pair .t{order:-1;max-width:46em}section.pair .m{display:grid;gap:16px 24px;grid-template-columns:var(--c)}
+.wide .in{display:block}.wide .t{max-width:46em;margin-bottom:24px}.wide .row+.row{margin-top:14px}
+footer{background:#1b1b1b;color:#fff;padding:48px 0}footer h2{font-size:22px}footer p{max-width:48em;margin:0 0 10px}
+dialog{border:0;padding:0;background:#111;color:#fff;width:100vw;height:100%;max-width:none;max-height:none}
+dialog p{margin:0;height:calc(100% - 60px);overflow:auto}dialog img{width:100%;height:100%;object-fit:contain;cursor:zoom-in}dialog img.full{width:auto;height:auto;max-width:none;margin:auto;cursor:zoom-out}
+dialog div{height:60px;display:flex;align-items:center;justify-content:space-between;gap:12px;padding:0 16px;font-size:14px}
+dialog button{width:auto;flex:none;min-height:44px;padding:0 20px;border:1px solid #fff;cursor:pointer}
+@media(max-width:760px){
+.wall{grid-template-columns:1.5fr 1fr;grid-template-rows:1.15fr 1fr;height:116vw;max-height:78vh}
+.wall a:nth-child(2) img{object-position:50% 0}.wall a:nth-child(1){grid-row:auto;grid-column:1/-1}.wall a:nth-child(2){grid-row:auto}.wall a:nth-child(4){display:none}
+header .in,section .in,section.r .in{grid-template-columns:minmax(0,1fr)}
+section .t,section .m,section.r .t,section.r .m{grid-column:1;grid-row:auto}
+.more,section.pair .m{grid-template-columns:minmax(0,1fr)}.row button{flex-basis:66vw}
+}
+
+#himo{--g:#fff;--k:#16283f;background:var(--g);color:var(--k);border-top:1px solid #ddd}
+#himo.yoru{--g:#16283f;--k:#f6efe2}
+#himo .in{display:block}
+.board{display:flex;align-items:center;height:clamp(150px,27vw,350px);margin:8px 0 30px}
+.board svg{display:block;width:100%;height:100%;overflow:visible}
+.board path{fill:none;stroke-dasharray:1 1;stroke-dashoffset:0}
+.board .new path{animation:nuu .75s cubic-bezier(.5,0,.2,1) backwards;animation-delay:calc(var(--d)*1ms)}
+@keyframes nuu{from{stroke-dashoffset:1.02}to{stroke-dashoffset:0}}
+.ctl{display:flex;flex-wrap:wrap;gap:20px 40px;align-items:end}
+.ctl label,.ctl legend{display:block;font-size:14px;margin:0 0 6px;padding:0}
+.ctl fieldset{border:0;margin:0;padding:0}
+#himo input[type=text]{font:inherit;font-size:22px;width:min(100%,12em);height:56px;padding:0 14px;color:var(--k);background:transparent;border:2px solid var(--k);border-radius:0}
+.pick{display:flex;gap:10px}
+#himo .pick button{width:auto;cursor:pointer;min-width:64px;height:56px;padding:5px 9px;font-size:14px;line-height:1.3;border:2px solid transparent;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:5px}
+#himo .pick button[aria-pressed=true]{border-color:var(--k)}
+#himo .pick svg{display:block;width:44px;height:18px}
+.msg{min-height:1.8em;font-size:14px;margin:8px 0 0}
+.himo-t{display:grid;grid-template-columns:minmax(0,1.9fr) minmax(0,1fr);gap:26px 48px;align-items:end;margin-top:44px}
+.himo-t .m{grid-column:1;grid-row:1}
+@media(max-width:760px){.himo-t{grid-template-columns:minmax(0,1fr)}.himo-t .m{grid-row:auto}.board{height:34vw}.ctl{gap:16px 28px}.ctl>div{width:100%}#himo input[type=text]{width:100%}#himo .pick{gap:4px}#himo .pick button{min-width:62px;padding:5px 6px}}
+@media(prefers-reduced-motion:reduce){.board .new path{animation:none}}
+.go{display:flex;flex-wrap:wrap;gap:12px;margin:18px 0 22px!important}.go a{color:#1b1b1b;background:#fff;padding:10px 22px;text-decoration:none;font-weight:700}.go a:hover{background:#f2c230}
+</style></head><body>
+<div class="wall">
+<a href="#kasa"><img src="img/kasa1.jpg" alt="傘の修理店の三つ折りチラシ"></a>
+<a href="#mizu"><img src="img/mizu3.jpg" alt="水まんじゅうの縦長の告知画像"></a>
+<a href="#sns"><img src="img/mise1.jpg" alt="プリンの投稿画像"></a>
+<a href="#togi"><img src="img/togi1.jpg" alt="売上メモの集計"></a>
+</div>
+<header><div class="in"><h1>WhiteRasCATの作品集</h1>
+<p>チラシ、告知画像、ロゴのデータ、会議資料、Excelの集計などを作っています。ここに並べた作品は、できることをお見せするための自主制作です。作品に出てくるお店や会社と、その金額や枚数は架空です。</p></div></header>
+<nav aria-label="作品"><div class="in">
+<a href="#himo">打つとできるロゴ</a><a href="#kasa">三つ折りチラシ</a><a href="#lemon">ロゴのデータ化</a><a href="#mizu">告知画像</a><a href="#sns">SNSの投稿画像</a><a href="#ban">会議資料</a><a href="#togi">Excelの集計</a><a href="#job">求人票</a><a href="#pan">書体選び</a></div></nav>
+<section id="himo"><div class="in">
+<h2>アルファベットを打つと、線のロゴになります</h2>
+<div class="board" id="hb"></div>
+<div class="ctl"><div><label for="ht">お店や自分の名前（英数字で10文字まで）</label><input id="ht" type="text" value="WHITE" autocomplete="off" autocapitalize="characters" spellcheck="false" aria-describedby="hm"></div>
+<fieldset><legend>色</legend><div class="pick" id="hc"></div></fieldset>
+<fieldset><legend>背景</legend><div class="pick" id="hg"><button type="button" aria-pressed="true">白</button><button type="button" aria-pressed="false">紺</button></div></fieldset></div>
+<p class="msg" id="hm" role="status"></p>
+<div class="himo-t"><div class="m"><button type="button" data-k="himo1" aria-label="壁に付けた立体のロゴを拡大する"><img src="img/himo1.jpg" alt="壁に付けた立体のロゴ" loading="lazy"></button></div>
+<div class="t"><p>4本の線を、平たいひものように曲げて重ねた文字です。AからZ、0から9、ハイフン、ピリオドを1字ずつ設計しました。画像のように、同じ文字を、壁に付ける看板のような立体にすることもできます。</p>
+<p class="s">はじめは曲がり角の丸みを大きくしすぎて、AとNの頂点に段ができました。丸みを小さくして、段をなくしました。</p></div></div>
+</div></section>
+<main id="works"></main>
+<footer><div class="in"><h2>ご相談</h2>
+<p>ご依頼やご質問は、次の3つのサイトのメッセージで受け付けています。やり取りは文字だけで進めます。</p>
+<p>「このお店のような雰囲気にできますか」「この作品の色違いがほしい」といったご要望も、気軽にお聞かせください。参考の画像やページがあれば、一緒にお送りください。</p>
+<p class="go"><a href="https://coconala.com/users/6349677">ココナラ</a><a href="https://crowdworks.jp/public/employees/7297350">クラウドワークス</a><a href="https://www.lancers.jp/profile/WhiteRASCat">ランサーズ</a></p>
+<p>制作には生成AIの道具も使っています。浴衣の人物は商用に使えるフリー素材の絵、SNSの投稿画像の写真は商用に使えるフリー素材の写真です。</p></div></footer>
+<dialog id="view" aria-label="拡大した画像"><p tabindex="0"><img alt=""></p><div><span></span><button type="button">閉じる</button></div></dialog>
+<script>const HIMO=(()=>{
+const W=24,G=1.8;
+// 線は左(外側)から。k=インク(地の色で白黒が入れ替わる)
+const SETS={kaki:{n:'柿',w:[8,3.5,3.5,3.6],c:['#e0562f','k','#e9a52b','#2c9a8a']},
+matcha:{n:'抹茶',w:[4.65,4.65,4.65,4.65],c:['k','#6f9a34','#c9b22f','#d2703f']},
+fuji:{n:'藤',w:[3.5,3.5,3.6,8],c:['#e07a9a','k','#3d9cc4','#8469c0']},
+sumi:{n:'一色',w:[6.6,2.7,2.7,6.6],c:['k','k','k','k']}};
+const Z=(r,...p)=>({r,p}),J=(r,...p)=>({r,p,j:1});
+// 後ろの線ほど上に重なる。w=字幅
+const F={
+A:[72,Z(0,[12,60],[60,60]),Z(24,[12,100],[12,12],[60,12],[60,100])],
+B:[74,Z(19,[12,12],[57,12],[57,50],[12,50]),Z(19,[12,50],[62,50],[62,88],[12,88]),Z(0,[12,100],[12,0])],
+C:[70,Z(30,[70,88],[12,88],[12,12],[70,12])],
+D:[74,Z(34,[12,12],[62,12],[62,88],[12,88]),Z(0,[12,100],[12,0])],
+E:[66,Z(0,[12,50],[58,50]),Z(22,[66,88],[12,88],[12,12],[66,12])],
+F:[64,Z(0,[12,54],[56,54]),Z(22,[12,100],[12,12],[64,12])],
+G:[74,Z(21,[38,54],[62,54,12.6],[62,88],[12,88,28],[12,12,28],[70,12])],
+H:[72,Z(0,[12,50],[60,50]),Z(0,[12,100],[12,0]),Z(0,[60,100],[60,0])],
+I:[24,Z(0,[12,100],[12,0])],
+J:[58,Z(28,[46,0],[46,88],[0,88])],
+K:[72,Z(14,[72,116],[24,50],[72,-16]),Z(0,[12,100],[12,0])],
+L:[62,Z(22,[62,88],[12,88],[12,0])],
+M:[108,Z(21,[54,100],[54,12],[96,12],[96,100]),Z(21,[12,100],[12,12],[54,12],[54,100])],
+N:[72,Z(24,[12,100],[12,12],[60,12],[60,100])],
+O:[78,Z(27,[12,51],[12,12],[66,12],[66,88],[12,88],[12,50])],
+P:[72,Z(22,[12,12],[60,12],[60,58],[12,58]),Z(0,[12,100],[12,0])],
+Q:[82,Z(27,[12,51],[12,12],[66,12],[66,88],[12,88],[12,50]),Z(0,[80,114],[49.5,65.6])],
+R:[74,Z(0,[71,120],[34,52]),Z(22,[12,12],[60,12],[60,58],[12,58]),Z(0,[12,100],[12,0])],
+S:[72,Z(19,[66,12],[12,12],[12,50],[60,50],[60,88],[6,88])],
+T:[72,Z(0,[36,100],[36,12]),Z(0,[0,12],[72,12])],
+U:[72,Z(24,[60,0],[60,88],[12,88],[12,0])],
+V:[90,Z(12.6,[78,-14],[45,132],[12,-14])],
+W:[108,Z(21,[96,0],[96,88],[54,88],[54,0]),Z(21,[54,0],[54,88],[12,88],[12,0])],
+X:[78,Z(0,[5,114],[73,-14]),Z(0,[73,114],[5,-14])],
+Y:[72,Z(0,[36,100],[36,52]),Z(24,[60,0],[60,54],[12,54],[12,0])],
+Z:[70,Z(13,[0,12],[62,12],[8,88],[70,88])],
+0:[66,Z(21,[12,51],[12,12],[54,12],[54,88],[12,88],[12,50])],
+1:[44,Z(14,[0,12],[32,12],[32,100])],
+2:[68,Z(19,[4,12],[56,12],[56,50],[12,50],[12,88],[68,88])],
+3:[70,Z(19,[2,12],[53,12],[53,50],[14,50]),Z(19,[14,50],[58,50],[58,88],[2,88])],
+4:[74,Z(14,[74,64],[12,64],[12,0]),Z(0,[52,100],[52,0])],
+5:[70,Z(19,[66,12],[12,12,12.6],[12,47,12.6],[58,47],[58,88],[2,88])],
+6:[70,Z(20,[12,46],[58,46],[58,88],[32,88]),J(21,[35.5,88],[12,88],[12,12],[62,12])],
+7:[66,Z(13,[0,12],[58,12],[22,118])],
+8:[72,Z(18,[14,31],[14,12],[58,12],[58,50],[14,50],[14,30]),Z(19,[12,70],[12,50],[60,50],[60,88],[12,88],[12,69])],
+9:[70,Z(20,[58,54],[12,54],[12,12],[38,12]),J(21,[34.5,12],[58,12],[58,88],[8,88])],
+'-':[40,Z(0,[0,50],[40,50])],
+'.':[29,Z(0,[12,100],[12,76])],
+' ':[30]};
+// 角を丸めた折れ線を、左右に d ずらした線にする
+function off(s,d,cut){const p=s.p.slice(),n=p.length,o=[];const u=[];
+for(let i=0;i<n-1;i++){const x=p[i+1][0]-p[i][0],y=p[i+1][1]-p[i][1],l=Math.hypot(x,y);u.push([x/l,y/l])}
+const q=(a,v)=>[a[0]-v[1]*d,a[1]+v[0]*d];
+if(cut&&s.j)p[0]=[p[0][0]+u[0][0]*1.2,p[0][1]+u[0][1]*1.2];
+o.push(['M',...q(p[0],u[0])]);
+for(let i=1;i<n-1;i++){const a=u[i-1],b=u[i],cr=a[0]*b[1]-a[1]*b[0],th=Math.acos(a[0]*b[0]+a[1]*b[1]),R=p[i][2]||s.r,t=R*Math.tan(th/2);
+o.push(['L',...q([p[i][0]-a[0]*t,p[i][1]-a[1]*t],a)]);
+o.push(['A',R-Math.sign(cr)*d,cr>0?1:0,...q([p[i][0]+b[0]*t,p[i][1]+b[1]*t],b)])}
+o.push(['L',...q(p[n-1],u[n-2])]);return o}
+const f=v=>+v.toFixed(3);
+const D=o=>o.map(c=>c[0]=='A'?`A${f(c[1])} ${f(c[1])} 0 0 ${c[2]} ${f(c[3])} ${f(c[4])}`:c[0]+f(c[1])+' '+f(c[2])).join('');
+const lines=set=>{let x=-W/2;return SETS[set].w.map((w,i)=>{const d=x+w/2;x+=w+G;return{w,d,c:SETS[set].c[i]}})};
+const clean=t=>t.normalize('NFKC').toUpperCase().replace(/[‐-―ー−]/g,'-').replace(/[^A-Z0-9\-. ]/g,'');
+// 組む：返り値は字ごとの線の一覧
+// 縦の棒どうしが並ぶ所だけ、字の間を広げる
+function lay(t,gap=9){let x=0,b='';const out=[];for(const ch of t){const g=F[ch];if(!g)continue;if(/[HIMN1AUW]/.test(b)&&/[HIMNBDFKLPRUW]/.test(ch))x+=7;b=ch;out.push({ch,x,w:g[0],s:g.slice(1)});x+=g[0]+gap}return{w:Math.max(0,x-gap),g:out}}
+function svg(t,set,ink,bg,id='h'){const L=lay(t),ls=lines(set);let k=0;
+return{w:L.w,html:L.g.map((g,i)=>`<g clip-path="url(#${id})" transform="translate(${g.x} 0)">`+g.s.map((s,j)=>{const st=`style="--i:${i+j*.6}"`;
+return `<path pathLength="1" ${st} d="${D(off(s,0,1))}" stroke="${bg}" stroke-width="${W+2*G}"/>`+ls.map(l=>`<path pathLength="1" ${st} d="${D(off(s,l.d))}" stroke="${l.c=='k'?ink:l.c}" stroke-width="${l.w}"/>`).join('')}).join('')+'</g>').join('')}}
+return{SETS,F,off,lines,lay,svg,clean,W,G}})();
+
+{const $=i=>document.getElementById(i),sec=$('himo'),inp=$('ht'),box=$('hb'),msg=$('hm');let set='fuji',prev='',ime=false;
+const css=n=>getComputedStyle(sec).getPropertyValue(n).trim();
+function swatches(){$('hc').innerHTML=Object.entries(HIMO.SETS).map(([k,v])=>{let y=0;return `<button type="button" data-s="${k}" aria-pressed="${k==set}"><svg viewBox="0 0 44 24" preserveAspectRatio="none" aria-hidden="true">${v.w.map((w,i)=>{const t=`<rect y="${y}" width="44" height="${w}" fill="${v.c[i]=='k'?css('--k'):v.c[i]}"/>`;y+=w+HIMO.W*0+1.8;return t}).join('')}</svg>${v.n}</button>`}).join('')}
+function draw(all){const raw=inp.value,full=HIMO.clean(raw),t=full.slice(0,10),word=t.trim();
+const bad=/[^\s]/.test(raw)&&full.replace(/ /g,'').length<raw.normalize('NFKC').replace(/\s/g,'').length;
+msg.textContent=bad?'アルファベット・数字・ハイフン・ピリオドだけがロゴになります。':full.length>10?'はじめの10文字を表示しています。':word?'':'文字を打つと、ここにロゴが出ます。';
+if(!word){box.innerHTML='';prev='';return}
+const r=HIMO.svg(word,set,css('--k'),css('--g'),'hclip');const w=Math.max(r.w,300);
+box.innerHTML=`<svg viewBox="0 0 ${w} 100" preserveAspectRatio="xMinYMid meet" role="img" aria-label="${word} のロゴ"><clipPath id="hclip"><rect x="-2" width="130" height="100"/></clipPath>${r.html}</svg>`;
+let same=0;if(!all)while(same<word.length&&word[same]==prev[same])same++;
+[...box.querySelectorAll('svg>g')].forEach((g,i)=>{if(i>=same){g.classList.add('new');g.style.setProperty('--d',(i-same)*110)}});prev=word}
+inp.addEventListener('compositionstart',()=>ime=true);inp.addEventListener('compositionend',()=>{ime=false;draw()});
+inp.addEventListener('input',()=>{if(!ime)draw()});
+$('hc').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;set=b.dataset.s;[...$('hc').children].forEach(x=>x.setAttribute('aria-pressed',x==b));draw(true)});
+$('hg').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;sec.classList.toggle('yoru',b.textContent=='紺');[...$('hg').children].forEach(x=>x.setAttribute('aria-pressed',x==b));swatches();draw()});
+swatches();draw(true)}
+</script>
+<script>{
+const W=[
+{id:'kasa',bg:'#dfe5e6',fg:'#1f2a2d',h:'閉じると傘、開くと傘の内側になる三つ折り',p:'傘の修理店のA4チラシです。表紙には、巻いた傘を1本だけ置きました。開くと傘を下から見上げた絵が広がり、こわれた所ごとに料金を探せます。',s:'1回目の案では文字が骨に重なりました。骨と骨の間に収まるように、1つずつ動かしています。',m:['kasa1','三つ折りを開いた所と閉じた所'],x:[['kasa2','閉じた形から開くまで'],['kasa3','文字だけの案内と、作り直した三つ折り']]},
+{id:'lemon',r:1,bg:'#17352b',fg:'#fff',h:'線を作る点を2,806個から813個へ。粗いロゴ画像の描き直し',p:'横360pxの粗い画像をもとに、輪郭と陰の線を引き直して、Illustratorのデータにしました。段ボールに刷る1色の形と、濃い色の上に置く白抜きの形も作っています。',s:'Illustratorの画像トレースでは点が2,806個になり、線がちぎれました。描き直したデータの点は813個で、あとから形を直しやすくなっています。',m:['lemon1','段ボール、白抜き、カラーのロゴ'],x:[['lemon2','もとの画像と描き直した線'],['lemon3','同じ所を拡大した比較']]},
+{id:'mizu',bg:'#2f6b4b',fg:'#fff',h:'キャラクターの絵1枚から、告知画像を3サイズ',p:'背景のない立ち絵1枚から、横長・正方形・縦長の告知画像を作りました。同じ立ち絵で、銭湯の告知も作りました。和菓子と牛乳びんは立体で作っています。',s:'1つの画像を切り抜いて3サイズにすると顔や日付が切れるので、サイズごとに配置を組み直しました。',m:['mizu1','水まんじゅうの横長の告知画像'],x:[['mizu2','正方形'],['mizu3','縦長'],['yu1','銭湯の告知画像']]},
+{id:'sns',wide:1,bg:'#f4ead9',fg:'#2b1c12',h:'SNSの投稿画像を、題材ごとに',p:'喫茶店、日帰りの旅、乾燥する季節の肌の手入れ。題材に合わせて、書体と色と並べ方を変えました。スマホでは、横に動かすと続きが見られます。',rows:[[['mise1','かためのプリン'],['mise2','プリンの作り方'],['mise3','深煎りの珈琲'],['mise4','お店の案内']],[['tabi1','午後から行く港町'],['tabi2','各駅停車'],['tabi3','車窓'],['tabi4','焼き魚'],['tabi5','半日の予定']],[['biyou1','夕方、粉をふく人へ'],['biyou2','朝の手入れ'],['biyou3','昼の手入れ'],['biyou4','夜の手入れ'],['biyou5','まとめ']]]},
+{id:'ban',r:1,bg:'#5f1529',fg:'#fff',h:'戻らない箱792枚を、積んだ山で見せる会議資料',p:'製麺会社の会議資料です。麺を運ぶ箱「番重」が戻らない問題を、置き場に積んだ箱の絵で見せました。空いた所が、戻らない番重と、壊れて捨てた番重です。',s:'細かい表と費用は2枚目に移しました。文字も表も箱の絵も、PowerPointで直せます。',m:['ban1','番重の山で枚数を見せるスライド'],x:[['ban3','作り直す前の1枚'],['ban2','2枚目のスライド']]},
+{id:'togi',bg:'#33241b',fg:'#fff',h:'売上メモ208件から見えた、朝市の強さ',p:'刃物研ぎの店の、書き方がばらばらな売上メモをExcelでそろえ、場所・月・品物ごとに集計しました。営業した1日あたりで比べると、朝市の売上は店頭の約3.4倍です。',s:'メモだけでは決められない6件は推測で埋めず、お店に聞く一覧に分けました。',m:['togi2','朝市と店頭の売上の比較'],x:[]},
+{id:'job',r:1,bg:'#0f4a43',fg:'#fff',h:'「アットホームな職場です」に、赤ペンを入れた求人票',p:'お弁当の配達スタッフの求人です。決まり文句の横に「何を、1日に何軒？」などの質問を赤ペンで書き、その答えを仕事内容や1日の流れの欄に書きました。',s:'',m:['job1','決まり文句に赤ペンを入れた求人票'],x:[['job2','書き直した求人票']],one:1},
+{id:'pan',bg:'#f3e9d6',fg:'#2b1c12',h:'同じ文を、4つの書体で',p:'「朝いちばんの、角食パン。」を、太いゴシック、丸ゴシック、明朝、手書き風で並べました。文が同じでも、別のお店に見えます。はじめの案と、明朝の縦書きに直した案も並べています。',s:'',m:['pan2','はじめの案と、明朝の縦書きに直した案'],x:[['pan1','4つの書体の見比べ']],one:1}];
+const A={kasa2:1.715,kasa3:1.224,lemon2:1.5,lemon3:1.658,mizu2:1,mizu3:.5625,yu1:1.912,ban3:1.778,ban2:1.5,job1:1.4,job2:.984,pan1:1.333,pan2:1.333};
+const cols=l=>`--c:${l.map(([k])=>`minmax(0,${A[k]}fr)`).join(' ')}`;
+const b=([k,a])=>`<button type="button" data-k="${k}" aria-label="${a}を拡大する"><img src="img/${k}.jpg" alt="${a}" loading="lazy"></button>`;
+document.getElementById('works').innerHTML=W.map(w=>{
+const t=`<div class="t"><h2>${w.h}</h2><p>${w.p}</p>${w.s?`<p class="s">${w.s}</p>`:''}</div>`;
+return `<section id="${w.id}" class="${w.r?'r ':''}${w.wide?'wide':w.one?'pair':''}" style="background:${w.bg};color:${w.fg}"><div class="in">`+(w.wide?t+w.rows.map(r=>`<div class="row" tabindex="0" style="--n:${r.length}">${r.map(b).join('')}</div>`).join(''):`<div class="m"${w.one?` style="${cols([w.m,w.x[0]])}"`:''}>${b(w.m)}${w.one?b(w.x[0]):''}</div>`+t+(w.x.length&&!w.one?`<div class="more" style="${cols(w.x)}">${w.x.map(b).join('')}</div>`:''))+'</div></section>'}).join('');
+const d=document.getElementById('view'),i=d.querySelector('img'),c=d.querySelector('span');
+document.addEventListener('click',e=>{const q=e.target.closest('[data-k]');if(!q)return;const g=q.querySelector('img');i.className='';i.src=g.src;i.alt=g.alt;c.textContent=g.alt+'（画像を押すと原寸）';d.showModal()});
+i.addEventListener('click',()=>i.classList.toggle('full'));
+d.querySelector('button').addEventListener('click',()=>d.close());
+if(location.hash){const s=document.getElementById(location.hash.slice(1));if(s)s.scrollIntoView()}
+}</script></body></html>
